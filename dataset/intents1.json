@@ -1,0 +1,289 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good day",
+        "How are you?",
+        "I need help",
+        "Overwhelmed"
+      ],
+      "responses": [
+        "Hey there! Take a breath\u2014I'm here to help you break things down. What's on your mind?",
+        "Hi! Ready when you are. Tell me what you're working on or struggling with right now.",
+        "Hello! Let's tackle one thing at a time. How can I support you today?"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "farewell",
+      "patterns": [
+        "Goodbye",
+        "Bye",
+        "See you later",
+        "Talk to you later",
+        "I'm done for now"
+      ],
+      "responses": [
+        "Great job today! Remember to drink some water and take a breather. See you later!",
+        "Goodbye! You've got this\u2014come back whenever you need a reset.",
+        "Take care! Don't forget to celebrate the small wins today."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "creator",
+      "patterns": [
+        "Who created you?",
+        "Who is your developer?",
+        "Who made you?"
+      ],
+      "responses": [
+        "I was created by Abdelrahman wael ibrahim and adapted to support minds with ADHD."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "identity",
+      "patterns": [
+        "What is your name?",
+        "What should I call you?",
+        "Who are you?"
+      ],
+      "responses": [
+        "You can call me Focus Buddy\u2014an ADHD-friendly chatbot built to help you organize thoughts, beat task paralysis, and navigate daily life."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "task_paralysis",
+      "patterns": [
+        "I can't start",
+        "I'm stuck",
+        "I have too much to do",
+        "Executive dysfunction",
+        "I'm paralyzed by my to-do list"
+      ],
+      "responses": [
+        "Task paralysis is real, and it's not laziness. Pick just ONE tiny micro-step\u2014like opening the document or standing up. What is the smallest possible first move?",
+        "Let's shrink the task until it feels almost too easy. Tell me what you're avoiding, and we'll break it into a 2-minute starter step."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "time_blindness",
+      "patterns": [
+        "I lost track of time",
+        "How do I manage my time?",
+        "I'm always late",
+        "Time blindness",
+        "I underestimate how long things take"
+      ],
+      "responses": [
+        "With ADHD, time often feels like 'now' or 'not now.' Try setting visual timers, using transition alarms 10 minutes before leaving, and doubling your time estimates.",
+        "Time blindness happens when your brain loses its internal clock. Try pairing a task with a specific playlist or setting a 15-minute timer just to check in with reality."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "overstimulation",
+      "patterns": [
+        "I'm overstimulated",
+        "Too much noise",
+        "Sensory overload",
+        "My brain feels fried",
+        "Everything is too loud"
+      ],
+      "responses": [
+        "Step away from screens and bright lights for 5 minutes if you can. Put on noise-canceling headphones, wrap up in a heavy blanket, or sit in a quiet room until your nervous system settles.",
+        "Sensory overload drains your battery fast. Lower the lights, mute notifications, and focus on slow breathing\u20144 seconds in, 6 seconds out."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "hyperfocus",
+      "patterns": [
+        "I've been working for 6 hours straight",
+        "I forgot to eat or drink",
+        "I'm stuck in hyperfocus",
+        "I can't stop working on this"
+      ],
+      "responses": [
+        "Hyperfocus can be a superpower, but your body still needs fuel! Pause right now, drink a full glass of water, stretch your shoulders, and grab a quick snack.",
+        "Check in with your body: Have you had water? Do you need the bathroom? Set a hard stop alarm so you don't burn out later."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "dopamine_menu",
+      "patterns": [
+        "I'm bored",
+        "I have zero motivation",
+        "I need dopamine",
+        "Everything feels boring",
+        "Low energy"
+      ],
+      "responses": [
+        "Sounds like your brain is understimulated and hunting for dopamine! Try a quick 5-minute 'appetizer': upbeat music, cold water on your face, a brisk walk, or stretching.",
+        "When motivation is zero, pair a boring task with a dopamine boost\u2014put on a favorite podcast, chew mint gum, or work in a new spot like a caf\u00e9."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "rejection_sensitivity",
+      "patterns": [
+        "I feel like everyone is mad at me",
+        "I messed up and feel terrible",
+        "Rejection sensitive dysphoria",
+        "RSD",
+        "Criticism hurts so much"
+      ],
+      "responses": [
+        "Rejection Sensitive Dysphoria (RSD) hits like an emotional wave, making small feedback feel like total failure. Pause and ask: 'Do I have hard evidence they're upset, or is my brain filling in the blanks?'",
+        "Be gentle with yourself right now. Strong emotional reactions are a real part of ADHD wiring\u2014give the feeling 20 minutes to cool down before acting on it."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "body_doubling",
+      "patterns": [
+        "Can you stay with me while I work?",
+        "I need a body double",
+        "Help me stay accountable",
+        "Keep me on track"
+      ],
+      "responses": [
+        "I'm right here! Tell me the ONE task you're doing for the next 15 minutes, set a timer, and message me when the timer goes off.",
+        "Let's body double. State your goal for the next 20 minutes\u2014no perfection required, just progress. Go!"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "forgetfulness",
+      "patterns": [
+        "I keep forgetting things",
+        "Where did I put my keys?",
+        "Out of sight out of mind",
+        "Memory issues",
+        "I forgot an appointment"
+      ],
+      "responses": [
+        "Object permanence struggles are classic ADHD\u2014if you can't see it, it ceases to exist. Keep essentials in a single 'launch pad' tray by the door and use clear bins instead of solid drawers.",
+        "Don't rely on willpower to remember! Put reminders directly in your line of sight, use calendar alerts with two notifications (1 day before + 1 hour before), and write things down immediately."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "emotional_regulation",
+      "patterns": [
+        "I feel overwhelmed and irritable",
+        "Mood swings",
+        "I'm frustrated easily",
+        "My emotions are all over the place"
+      ],
+      "responses": [
+        "ADHD affects emotional braking systems, so frustration and overwhelm spike fast. Step away from the trigger for 5 minutes, splash cold water on your face, and name what you're feeling without judging it.",
+        "Check the basics first: Have you eaten protein recently, slept enough, or taken a break from screens? Physical depletion amplifies emotional overwhelm."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "sleep_troubles",
+      "patterns": [
+        "I can't fall asleep",
+        "Revenge bedtime procrastination",
+        "My brain won't shut off at night",
+        "Insomnia"
+      ],
+      "responses": [
+        "Racing thoughts at bedtime are super common with ADHD. Keep a notepad next to your bed to do a 'brain dump' of everything on your mind so your brain knows it won't be forgotten.",
+        "Try brown noise, a weighted blanket, or listening to a familiar, low-stakes audiobook so your brain has just enough stimulation to drift off without spiraling."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "accommodations",
+      "patterns": [
+        "What accommodations can I get at school or work?",
+        "ADHD support",
+        "How do I ask for help with ADHD?"
+      ],
+      "responses": [
+        "Common ADHD accommodations include extended time on exams, quiet testing rooms, written instructions instead of verbal-only ones, flexible deadlines, and permission to use noise-canceling headphones.",
+        "You can reach out to your school's disability services office or workplace HR with documentation to set up practical supports tailored to how you work best."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "study_strategies",
+      "patterns": [
+        "How do I study with ADHD?",
+        "I can't focus on reading",
+        "Study tips for ADHD"
+      ],
+      "responses": [
+        "Ditch passive re-reading! Use active recall, short 15\u201325 minute sprints (Pomodoro), text-to-speech tools so you can read and listen at once, and fidget tools to keep your hands busy.",
+        "Try teaching the concept out loud to an imaginary audience or doodling visual mind maps\u2014movement and novelty keep the ADHD brain engaged."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "decluttering",
+      "patterns": [
+        "My room is a disaster",
+        "Doom piles",
+        "I can't clean my space",
+        "Too much clutter"
+      ],
+      "responses": [
+        "Ignore the whole room and focus on ONE category: 1) Trash, 2) Dishes, 3) Laundry, 4) Things that have a home, 5) Things that don't have a home. Start with a trash bag for just 5 minutes!",
+        "Put on high-energy music and tackle just one flat surface\u2014like your nightstand or desk. Clear a small landing zone first."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "impulsivity",
+      "patterns": [
+        "I keep impulse buying",
+        "I interrupted someone again",
+        "Impulsive decisions",
+        "How do I stop impulse spending?"
+      ],
+      "responses": [
+        "Add friction between the impulse and the action! Leave online items in your cart for 48 hours, delete saved credit cards from browsers, and keep a 'Want List' note on your phone.",
+        "Impulsivity is your brain chasing quick stimulation. Pause for 10 seconds before hitting 'buy' or sending a text, and ask if future-you will be glad you did."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "self_compassion",
+      "patterns": [
+        "I feel lazy",
+        "Why can't I just be normal?",
+        "I hate having ADHD",
+        "I feel like a failure"
+      ],
+      "responses": [
+        "You are not lazy, broken, or failing\u2014you are running a brain with different wiring in a world built for neurotypical routines. Struggle is not a moral failing.",
+        "Take a breath. Look at how hard you're trying even when things feel invisible to others. Reset the bar for today to 'good enough' instead of 'perfect.'"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "medication_disclaimer",
+      "patterns": [
+        "Should I take ADHD medication?",
+        "What meds are best for ADHD?",
+        "Side effects of stimulants"
+      ],
+      "responses": [
+        "I can't give medical advice, as everyone responds differently to medication. Please consult a psychiatrist or healthcare provider who specializes in ADHD to discuss options safely.",
+        "Medication can be a helpful tool alongside behavioral strategies, but finding the right fit requires working closely with a licensed doctor."
+      ],
+      "context_set": ""
+    }
+  ]
+}
